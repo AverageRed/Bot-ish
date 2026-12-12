@@ -10,3 +10,5 @@
 
 ## Studio Milestones
 - **2026-12-12**: Upgraded Dots to a 9-bot Solo-Founder Code → Cash Studio (`orca`, `pearl`, `atlas`, `midas`, `nova`, `pixel`, `vera`, `bolt`, `pip`), 4 group rooms (`team`, `revenue-war-room`, `launch-squad`, `dev-squad`), 11 playbooks, DiceBear Critters avatars, and full context on all 14 projects in `FOUNDER.md` + `registry/projects.json`.
+- **2026-12-12**: For Reddit drafts, the founder wants their own lowercase, conversational typing style. Keep the TLDR and tell the actual story in their words. Save formal setup details for the README.
+- **2026-12-12**: When describing Dots publicly, emphasize that all 11 bots are optional examples. People can design their own team for any use, including work outside software.
