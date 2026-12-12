@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dots — 11-Bot Solo-Founder Studio</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    font-family: var(--font-sans, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
+    color: var(--foreground, #e5e7eb);
+    line-height: 1.45;
+  }
+  .wrap { width: 100%; display: flex; flex-direction: column; gap: 14px; }
+  .meta-bar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 8px; padding: 12px 16px;
+    background: var(--card, rgba(255,255,255,0.04));
+    border: 1px solid var(--border, rgba(255,255,255,0.1));
+    border-radius: var(--radius, 12px);
+  }
+  .meta-title { font-size: 15px; font-weight: 700; letter-spacing: -0.01em; }
+  .meta-sub { font-size: 12px; color: var(--muted-foreground, #9ca3af); margin-top: 2px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .pill {
+    font-family: var(--font-mono, ui-monospace, monospace);
+    font-size: 11px; padding: 3px 8px; border-radius: 999px;
+    background: var(--secondary, rgba(255,255,255,0.07));
+    border: 1px solid var(--border, rgba(255,255,255,0.1));
+    color: var(--foreground, #e5e7eb);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+  @media (max-width: 640px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 420px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    display: flex; flex-direction: column; gap: 9px;
+    padding: 13px;
+    background: var(--card, rgba(255,255,255,0.04));
+    border: 1px solid var(--border, rgba(255,255,255,0.1));
+    border-radius: var(--radius, 12px);
+  }
+  .card-top { display: flex; align-items: center; gap: 11px; }
+  .avatar {
+    width: 48px; height: 48px; flex-shrink: 0;
+    border-radius: 13px; overflow: hidden;
+    border: 1px solid var(--border, rgba(255,255,255,0.12));
+  }
+  .name { font-size: 13px; font-weight: 700; letter-spacing: -0.01em; }
+  .role { font-size: 11px; color: var(--muted-foreground, #9ca3af); margin-top: 1px; }
+  .stage {
+    font-size: 10.5px; padding: 4px 8px; border-radius: 8px;
+    background: var(--secondary, rgba(255,255,255,0.06));
+    color: var(--foreground, #d1d5db);
+    font-weight: 500;
+  }
+  .new-badge {
+    display: inline-block; margin-left: 4px; padding: 1px 5px; font-size: 9px;
+    font-weight: 700; border-radius: 5px; text-transform: uppercase;
+    background: var(--accent-surface, rgba(16,185,129,0.16));
+    color: var(--success, #10b981); vertical-align: middle;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="meta-bar">
+    <div>
+      <div class="meta-title">Dots — Solo-Founder 11-Bot Studio</div>
+      <div class="meta-sub">Supercharged with 40 curated skills, manual social media management &amp; 8 PM daily field newspaper.</div>
+    </div>
+    <div class="pill-row">
+      <span class="pill">opencode/muse-ember-1.1-free · max</span>
+      <span class="pill">11 bots · 40 skills</span>
+      <span class="pill">8 PM Daily Paper</span>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="card-top">
+        <img class="avatar" src="/home/kedwan/.t3/projects/dots/assets/avatars/orca.svg" alt="Orca">
+        <div>
+          <div class="name">🔘 Orca Bot</div>
+          <div class="role">COO &amp; Skill Architect</div>
+        </div>
+      </div>
+      <div class="stage">skill-architect · founder-orchestration</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <img class="avatar" src="/home/kedwan/.t3/projects/dots/assets/avatars/pearl.svg" alt="Pearl">
+        <div>
+          <div class="name">⚪ Pearl</div>
+          <div class="role">Orca's Wife · Concierge</div>
+        </div>
+      </div>
+      <div class="stage">executive-briefing · handoff-to-pearl</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <img class="avatar" src="/home/kedwan/.t3/projects/dots/assets/avatars/atlas.svg" alt="Atlas">
+        <div>
+          <div class="name">🟤 Atlas</div>
+          <div class="role">Market Intel &amp; SEO</div>
+        </div>
+      </div>
+      <div class="stage">deep-competitive-intel · seo-and-pseo-audit</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <img class="avatar" src="/home/kedwan/.t3/projects/dots/assets/avatars/midas.svg" alt="Midas">
+        <div>
+          <div class="name">🟡 Midas</div>
+          <div class="role">Monetization &amp; Sales</div>
+        </div>
+      </div>
+      <div class="stage">pricing-and-packaging · conversion-cro-audit</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <img class="avatar" src="/home/kedwan/.t3/projects/dots/assets/avatars/nova.svg" alt="Nova">
+        <div>
+          <div class="name">🟠 Nova</div>
+          <div class="role">Growth &amp; Copy</div>
+        </div>
+      </div>
+      <div class="stage">conversion-copywriting · commit-to-content</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <img class="avatar" src="/home/kedwan/.t3/projects/dots/assets/avatars/echo.svg" alt="Echo">
+        <div>
+          <div class="name">🔴 Echo <span class="new-badge">New</span></div>
+          <div class="role">Social Media (No Auto)</div>
+        </div>
+      </div>
+      <div class="stage">social-media-playbook · social-listening-pulse</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <img class="avatar" src="/home/kedwan/.t3/projects/dots/assets/avatars/scoop.svg" alt="Scoop">
+        <div>
+          <div class="name">🟢 Scoop <span class="new-badge">New</span></div>
+          <div class="role">Newspaper Boy · 8 PM</div>
+        </div>
+      </div>
+      <div class="stage">daily-field-newspaper (Daily 20:00)</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <img class="avatar" src="/home/kedwan/.t3/projects/dots/assets/avatars/pixel.svg" alt="Pixel">
+        <div>
+          <div class="name">🟣 Pixel</div>
+          <div class="role">Conversion UI/UX</div>
+        </div>
+      </div>
+      <div class="stage">frontend-design-craft · daily-news-deck</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <img class="avatar" src="/home/kedwan/.t3/projects/dots/assets/avatars/vera.svg" alt="Vera">
+        <div>
+          <div class="name">🟢 Vera</div>
+          <div class="role">Ship-Gate QA &amp; Support</div>
+        </div>
+      </div>
+      <div class="stage">ship-gate-qa-and-security</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <img class="avatar" src="/home/kedwan/.t3/projects/dots/assets/avatars/bolt.svg" alt="Bolt">
+        <div>
+          <div class="name">🔴 Bolt</div>
+          <div class="role">Release &amp; Growth Coder</div>
+        </div>
+      </div>
+      <div class="stage">systematic-engineering · nextjs-react-expo</div>
+    </div>
+
+    <div class="card">
+      <div class="card-top">
+        <img class="avatar" src="/home/kedwan/.t3/projects/dots/assets/avatars/pip.svg" alt="Pip">
+        <div>
+          <div class="name">🔵 Pip</div>
+          <div class="role">Ops &amp; Packaging</div>
+        </div>
+      </div>
+      <div class="stage">launch-kit-ops · studio hygiene</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

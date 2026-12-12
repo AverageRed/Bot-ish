@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "notes": "Connectors map to T3 Code MCP servers configured via `t3_mcp_server_update` + `request_secret`. Use `.agents/skills/manage-connectors/SKILL.md` to add or update connectors.",
+  "installed": {},
+  "templates": {
+    "github": {
+      "scope": "environment",
+      "transport": "url-or-stdio",
+      "recommendedBots": {
+        "orca": "allow",
+        "bolt": "allow-read-and-pr-approve-merge",
+        "vera": "read-only",
+        "atlas": "read-only",
+        "pip": "read-only",
+        "midas": "read-only",
+        "nova": "read-only",
+        "pixel": "block",
+        "pearl": "read-only"
+      },
+      "notes": "Read repos, commits, PRs, issues, CI status; require founder approval before merging or publishing releases."
+    },
+    "polar-or-paddle": {
+      "scope": "environment",
+      "transport": "url-or-stdio",
+      "recommendedBots": {
+        "orca": "read-only-approve-changes",
+        "midas": "read-only-approve-pricing-edits",
+        "vera": "read-only",
+        "bolt": "sandbox-only",
+        "pearl": "read-only"
+      },
+      "notes": "Revenue, MRR, checkout conversion, webhook health. NEVER change live prices or issue refunds without founder approval."
+    },
+    "notion": {
+      "scope": "environment",
+      "transport": "url-oauth",
+      "recommendedBots": {
+        "orca": "allow",
+        "atlas": "read-only",
+        "midas": "allow-drafts",
+        "nova": "allow-drafts",
+        "vera": "allow-drafts",
+        "pip": "allow",
+        "pearl": "read-only"
+      },
+      "notes": "Content calendar, launch checklists, CRM leads, customer FAQ knowledge base."
+    },
+    "google-workspace": {
+      "scope": "environment",
+      "transport": "url-oauth",
+      "recommendedBots": {
+        "orca": "read-and-draft-approve-send",
+        "midas": "draft-only",
+        "nova": "draft-only",
+        "vera": "draft-only",
+        "atlas": "read-only",
+        "pearl": "read-only"
+      },
+      "notes": "Gmail, Calendar, Drive. Draft cold outbound and support replies; NEVER send externally without founder approval."
+    },
+    "slack": {
+      "scope": "environment",
+      "transport": "stdio-or-url",
+      "recommendedBots": {
+        "orca": "approve-before-post",
+        "nova": "draft-only",
+        "vera": "draft-only",
+        "pearl": "approve-before-post",
+        "atlas": "read-only"
+      },
+      "notes": "Community monitoring & customer alerts; require approval before posting externally."
+    },
+    "supabase": {
+      "scope": "project",
+      "transport": "url-or-stdio",
+      "recommendedBots": {
+        "bolt": "read-only-approve-migrations",
+        "vera": "read-only",
+        "atlas": "read-only"
+      },
+      "notes": "Scope per project via `projectId` so production databases stay isolated."
+    }
+  }
+}

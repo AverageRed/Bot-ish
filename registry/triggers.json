@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "notes": "Tracks all T3 Code `schedule_task` routines and webhooks across Dots (overall) and individual projects. Use `.agents/skills/manage-triggers/SKILL.md` to create, pause, or delete triggers.",
+  "overall": [
+    {
+      "scheduledTaskId": "scheduled-task:4ef90f9b-5efd-4419-aa0a-5eccd750f1e8",
+      "name": "scoop-daily-8pm-newspaper",
+      "title": "🌐 Scoop — Daily 8 PM Field Newspaper",
+      "ownerBot": "scoop",
+      "projectId": "f11da06a-af98-4f21-87b3-2df5d91736e1",
+      "schedule": {
+        "type": "fixed_time",
+        "timeOfDay": "20:00"
+      },
+      "enabled": true,
+      "nextRunAt": "2026-12-13T14:00:00.000Z",
+      "skill": "daily-field-newspaper",
+      "description": "Every day at 8:00 PM local time, Scoop curates 5-7 bite-sized mini-articles covering our exact tech/AI/indie-SaaS fields, saves to outputs/YYYY-MM-DD/daily-paper.md, posts in Scoop's thread, and pointers Pearl."
+    }
+  ],
+  "perProject": [],
+  "templates": [
+    {
+      "name": "daily-morning-brief",
+      "scope": "overall",
+      "projectId": "f11da06a-af98-4f21-87b3-2df5d91736e1",
+      "schedule": {
+        "type": "fixed_time",
+        "timeOfDay": "09:00",
+        "weekdays": [1, 2, 3, 4, 5]
+      },
+      "bindToCurrentThread": true,
+      "freshSession": false,
+      "description": "Weekday 9:00 AM briefing: Orca dispatches Atlas + Nova + Pixel and delivers the summary via Pearl."
+    },
+    {
+      "name": "weekly-projects-pulse",
+      "scope": "overall",
+      "projectId": "f11da06a-af98-4f21-87b3-2df5d91736e1",
+      "schedule": {
+        "type": "fixed_time",
+        "timeOfDay": "10:00",
+        "weekdays": [1]
+      },
+      "description": "Monday pulse check across active repos in `registry/projects.json`, delivered via Pearl."
+    },
+    {
+      "name": "github-pr-webhook",
+      "scope": "perProject",
+      "projectId": "<target-project-id>",
+      "schedule": {
+        "type": "webhook",
+        "filters": [
+          { "path": "headers.x-github-event", "op": "in", "value": ["pull_request", "issues"] }
+        ],
+        "dedupe": { "coalesceKey": "{{body.repository.full_name}}:{{body.number}}", "coalesceWindowSeconds": 120 }
+      },
+      "description": "Event-driven trigger when a PR or issue fires in a target project; reviews and reports back to Orca/Pearl."
+    }
+  ]
+}

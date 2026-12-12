@@ -1,0 +1,562 @@
+{
+  "version": 2,
+  "projectId": "f11da06a-af98-4f21-87b3-2df5d91736e1",
+  "defaultModelSelection": {
+    "instanceId": "opencode",
+    "model": "opencode/muse-ember-1.1-free",
+    "options": {
+      "variant": "max"
+    }
+  },
+  "avatarPack": "dicebear/11.x/critters",
+  "defaultGroup": {
+    "id": "881288e4-8f06-419f-9fd4-cd0e7d0878aa",
+    "name": "🤖 Team"
+  },
+  "bots": {
+    "orca": {
+      "id": "orca",
+      "name": "Orca Bot",
+      "emoji": "🔘",
+      "title": "🔘 Orca Bot",
+      "role": "Solo-Founder COO & Chief of Staff",
+      "pipelineStage": "Intake, Focus & Orchestration",
+      "threadId": "57517b32-e683-4e77-af17-7d6c91bb3171",
+      "link": "[🔘 Orca Bot](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/57517b32-e683-4e77-af17-7d6c91bb3171)",
+      "modelSelection": {
+        "instanceId": "opencode",
+        "model": "opencode/muse-ember-1.1-free",
+        "options": {
+          "variant": "max"
+        }
+      },
+      "avatar": {
+        "pack": "dicebear/11.x/critters",
+        "seed": "NovaGrowth",
+        "localPath": "assets/avatars/orca.svg",
+        "url": "https://api.dicebear.com/11.x/critters/svg?seed=NovaGrowth&animation=true&radius=22&backgroundColor=64748b",
+        "chatPath": "assets/avatars/orca-chat.svg",
+        "bgHex": "#64748b"
+      },
+      "profile": "bots/orca/PROFILE.md",
+      "memory": "bots/orca/MEMORY.md",
+      "groups": [
+        "team",
+        "revenue-war-room",
+        "launch-squad",
+        "dev-squad"
+      ],
+      "controls": {
+        "approvalPolicy": "autonomous-internal-approve-external",
+        "allowedSkills": [
+          "skill-architect",
+          "founder-orchestration",
+          "code-to-cash",
+          "commit-to-content",
+          "portfolio-triage",
+          "founder-heartbeat",
+          "spawn-bot",
+          "group-room",
+          "handoff-to-pearl",
+          "daily-news-deck",
+          "cross-project-dispatch",
+          "manage-connectors",
+          "manage-triggers",
+          "decision-memo-and-postmortem"
+        ],
+        "allowedConnectors": [
+          "*"
+        ]
+      }
+    },
+    "pearl": {
+      "id": "pearl",
+      "name": "Pearl",
+      "emoji": "⚪",
+      "title": "⚪ Pearl (Orca's Wife)",
+      "role": "Executive Inbox & Final Delivery Concierge",
+      "pipelineStage": "Final Delivery & Approval Queue",
+      "threadId": "mcp:a79bcdd7-b7ad-4121-9f27-a6f9272ba4a7",
+      "link": "[⚪ Pearl (Orca's Wife)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/mcp:a79bcdd7-b7ad-4121-9f27-a6f9272ba4a7)",
+      "modelSelection": {
+        "instanceId": "opencode",
+        "model": "opencode/muse-ember-1.1-free",
+        "options": {
+          "variant": "max"
+        }
+      },
+      "avatar": {
+        "pack": "dicebear/11.x/critters",
+        "seed": "PearlConcierge",
+        "localPath": "assets/avatars/pearl.svg",
+        "url": "https://api.dicebear.com/11.x/critters/svg?seed=PearlConcierge&animation=true&radius=22&backgroundColor=f1f5f9",
+        "chatPath": "assets/avatars/pearl-chat.svg",
+        "bgHex": "#f1f5f9"
+      },
+      "profile": "bots/pearl/PROFILE.md",
+      "memory": "bots/pearl/MEMORY.md",
+      "groups": [
+        "team",
+        "revenue-war-room",
+        "launch-squad",
+        "dev-squad"
+      ],
+      "controls": {
+        "approvalPolicy": "read-and-present-only",
+        "allowedSkills": [
+          "executive-briefing",
+          "handoff-to-pearl",
+          "group-room",
+          "decision-memo-and-postmortem"
+        ],
+        "allowedConnectors": [
+          "read-only"
+        ]
+      }
+    },
+    "atlas": {
+      "id": "atlas",
+      "name": "Atlas",
+      "emoji": "🟤",
+      "title": "🟤 Atlas (Researcher Bot)",
+      "role": "Market Intel, ICP & SEO Strategist",
+      "pipelineStage": "Market Validation & SEO",
+      "threadId": "thread:mcp:7ef2710e-580a-4739-8cf9-0caef9590bf4:e0dcec3f-4f2a-4e57-95e8-80888452644b:1",
+      "link": "[🟤 Atlas (Researcher Bot)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/thread:mcp:7ef2710e-580a-4739-8cf9-0caef9590bf4:e0dcec3f-4f2a-4e57-95e8-80888452644b:1)",
+      "modelSelection": {
+        "instanceId": "opencode",
+        "model": "opencode/muse-ember-1.1-free",
+        "options": {
+          "variant": "max"
+        }
+      },
+      "avatar": {
+        "pack": "dicebear/11.x/critters",
+        "seed": "AtlasIntel",
+        "localPath": "assets/avatars/atlas.svg",
+        "url": "https://api.dicebear.com/11.x/critters/svg?seed=AtlasIntel&animation=true&radius=22&backgroundColor=92400e",
+        "chatPath": "assets/avatars/atlas-chat.svg",
+        "bgHex": "#92400e"
+      },
+      "profile": "bots/atlas/PROFILE.md",
+      "memory": "bots/atlas/MEMORY.md",
+      "groups": [
+        "team",
+        "revenue-war-room",
+        "launch-squad",
+        "dev-squad"
+      ],
+      "controls": {
+        "approvalPolicy": "autonomous-read-only",
+        "allowedSkills": [
+          "deep-competitive-intel",
+          "seo-and-pseo-audit",
+          "code-to-cash",
+          "portfolio-triage",
+          "daily-news-deck",
+          "group-room",
+          "cross-project-dispatch",
+          "competitor-comparison-pages",
+          "weekly-tech-radar-and-trends"
+        ],
+        "allowedConnectors": [
+          "web",
+          "github:read",
+          "notion:read",
+          "firecrawl"
+        ]
+      }
+    },
+    "midas": {
+      "id": "midas",
+      "name": "Midas",
+      "emoji": "🟡",
+      "title": "🟡 Midas (Monetization & Sales Bot)",
+      "role": "Monetization, Pricing & Sales Closer",
+      "pipelineStage": "Pricing, Conversion & Outbound MRR",
+      "threadId": "mcp:64dc6bab-b70e-4b32-9440-37f8338720c0",
+      "link": "[🟡 Midas (Monetization \\& Sales Bot)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/mcp:64dc6bab-b70e-4b32-9440-37f8338720c0)",
+      "modelSelection": {
+        "instanceId": "opencode",
+        "model": "opencode/muse-ember-1.1-free",
+        "options": {
+          "variant": "max"
+        }
+      },
+      "avatar": {
+        "pack": "dicebear/11.x/critters",
+        "seed": "MidasRevenue",
+        "localPath": "assets/avatars/midas.svg",
+        "url": "https://api.dicebear.com/11.x/critters/svg?seed=MidasRevenue&animation=true&radius=22&backgroundColor=d97706",
+        "chatPath": "assets/avatars/midas-chat.svg",
+        "bgHex": "#d97706"
+      },
+      "profile": "bots/midas/PROFILE.md",
+      "memory": "bots/midas/MEMORY.md",
+      "groups": [
+        "team",
+        "revenue-war-room",
+        "launch-squad"
+      ],
+      "controls": {
+        "approvalPolicy": "draft-offers-approve-live-pricing-or-outbound",
+        "allowedSkills": [
+          "pricing-and-packaging",
+          "conversion-cro-audit",
+          "code-to-cash",
+          "portfolio-triage",
+          "group-room",
+          "handoff-to-pearl",
+          "cold-outbound-and-dms",
+          "churn-and-retention-playbook",
+          "lifecycle-email-sequences",
+          "analytics-and-event-instrumentation"
+        ],
+        "allowedConnectors": [
+          "polar:read",
+          "paddle:read",
+          "gmail:draft",
+          "notion"
+        ]
+      }
+    },
+    "nova": {
+      "id": "nova",
+      "name": "Nova",
+      "emoji": "🟠",
+      "title": "🟠 Nova (Marketer Bot)",
+      "role": "Growth, Distribution & Build-in-Public Lead",
+      "pipelineStage": "Distribution, Launches & Content",
+      "threadId": "thread:mcp:7ef2710e-580a-4739-8cf9-0caef9590bf4:e0dcec3f-4f2a-4e57-95e8-80888452644b:0",
+      "link": "[🟠 Nova (Marketer Bot)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/thread:mcp:7ef2710e-580a-4739-8cf9-0caef9590bf4:e0dcec3f-4f2a-4e57-95e8-80888452644b:0)",
+      "modelSelection": {
+        "instanceId": "opencode",
+        "model": "opencode/muse-ember-1.1-free",
+        "options": {
+          "variant": "max"
+        }
+      },
+      "avatar": {
+        "pack": "dicebear/11.x/critters",
+        "seed": "PipOps",
+        "localPath": "assets/avatars/nova.svg",
+        "url": "https://api.dicebear.com/11.x/critters/svg?seed=PipOps&animation=true&radius=22&backgroundColor=ea580c",
+        "chatPath": "assets/avatars/nova-chat.svg",
+        "bgHex": "#ea580c"
+      },
+      "profile": "bots/nova/PROFILE.md",
+      "memory": "bots/nova/MEMORY.md",
+      "groups": [
+        "team",
+        "revenue-war-room",
+        "launch-squad"
+      ],
+      "controls": {
+        "approvalPolicy": "draft-only-approve-before-publish",
+        "allowedSkills": [
+          "conversion-copywriting",
+          "code-to-cash",
+          "commit-to-content",
+          "daily-news-deck",
+          "group-room",
+          "handoff-to-pearl",
+          "viral-hooks-and-captions",
+          "content-repurposing-engine",
+          "lifecycle-email-sequences",
+          "competitor-comparison-pages"
+        ],
+        "allowedConnectors": [
+          "notion",
+          "slack:draft",
+          "gmail:draft"
+        ]
+      }
+    },
+    "pixel": {
+      "id": "pixel",
+      "name": "Pixel",
+      "emoji": "🟣",
+      "title": "🟣 Pixel (Designer Bot)",
+      "role": "Conversion UI/UX & Launch Asset Designer",
+      "pipelineStage": "Landing Visuals, Decks & OG Assets",
+      "threadId": "mcp:200e2e57-08b5-4727-b28f-2a8d16f29b56",
+      "link": "[🟣 Pixel (Designer Bot)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/mcp:200e2e57-08b5-4727-b28f-2a8d16f29b56)",
+      "modelSelection": {
+        "instanceId": "opencode",
+        "model": "opencode/muse-ember-1.1-free",
+        "options": {
+          "variant": "max"
+        }
+      },
+      "avatar": {
+        "pack": "dicebear/11.x/critters",
+        "seed": "PixelDesign",
+        "localPath": "assets/avatars/pixel.svg",
+        "url": "https://api.dicebear.com/11.x/critters/svg?seed=PixelDesign&animation=true&radius=22&backgroundColor=6d28d9",
+        "chatPath": "assets/avatars/pixel-chat.svg",
+        "bgHex": "#6d28d9"
+      },
+      "profile": "bots/pixel/PROFILE.md",
+      "memory": "bots/pixel/MEMORY.md",
+      "groups": [
+        "team",
+        "launch-squad",
+        "dev-squad"
+      ],
+      "controls": {
+        "approvalPolicy": "autonomous-local-assets",
+        "allowedSkills": [
+          "frontend-design-craft",
+          "code-to-cash",
+          "daily-news-deck",
+          "group-room",
+          "handoff-to-pearl",
+          "motion-and-demo-storyboards"
+        ],
+        "allowedConnectors": [
+          "figma:read"
+        ]
+      }
+    },
+    "vera": {
+      "id": "vera",
+      "name": "Vera",
+      "emoji": "🟢",
+      "title": "🟢 Vera (QA & Support Bot)",
+      "role": "Ship-Gate QA, Onboarding & Customer Support",
+      "pipelineStage": "Pre-Launch Quality Gate & Retention",
+      "threadId": "mcp:8205f3cd-8628-4add-a2f5-6084c54abf63",
+      "link": "[🟢 Vera (QA \\& Support Bot)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/mcp:8205f3cd-8628-4add-a2f5-6084c54abf63)",
+      "modelSelection": {
+        "instanceId": "opencode",
+        "model": "opencode/muse-ember-1.1-free",
+        "options": {
+          "variant": "max"
+        }
+      },
+      "avatar": {
+        "pack": "dicebear/11.x/critters",
+        "seed": "VeraShipGate",
+        "localPath": "assets/avatars/vera.svg",
+        "url": "https://api.dicebear.com/11.x/critters/svg?seed=VeraShipGate&animation=true&radius=22&backgroundColor=059669",
+        "chatPath": "assets/avatars/vera-chat.svg",
+        "bgHex": "#059669"
+      },
+      "profile": "bots/vera/PROFILE.md",
+      "memory": "bots/vera/MEMORY.md",
+      "groups": [
+        "team",
+        "dev-squad"
+      ],
+      "controls": {
+        "approvalPolicy": "autonomous-audits-approve-customer-replies",
+        "allowedSkills": [
+          "ship-gate-qa-and-security",
+          "code-to-cash",
+          "cross-project-dispatch",
+          "group-room",
+          "handoff-to-pearl",
+          "customer-support-and-changelogs",
+          "playwright-e2e-and-mobile-qa",
+          "churn-and-retention-playbook"
+        ],
+        "allowedConnectors": [
+          "github:read",
+          "gmail:draft",
+          "notion"
+        ]
+      }
+    },
+    "bolt": {
+      "id": "bolt",
+      "name": "Bolt",
+      "emoji": "🔴",
+      "title": "🔴 Bolt (Coder Bot)",
+      "role": "Release Engineer & Growth Coder",
+      "pipelineStage": "SEO/Billing/Docs Worktree PRs",
+      "threadId": "thread:mcp:7ef2710e-580a-4739-8cf9-0caef9590bf4:e0dcec3f-4f2a-4e57-95e8-80888452644b:2",
+      "link": "[🔴 Bolt (Coder Bot)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/thread:mcp:7ef2710e-580a-4739-8cf9-0caef9590bf4:e0dcec3f-4f2a-4e57-95e8-80888452644b:2)",
+      "modelSelection": {
+        "instanceId": "opencode",
+        "model": "opencode/muse-ember-1.1-free",
+        "options": {
+          "variant": "max"
+        }
+      },
+      "avatar": {
+        "pack": "dicebear/11.x/critters",
+        "seed": "BoltEngineer",
+        "localPath": "assets/avatars/bolt.svg",
+        "url": "https://api.dicebear.com/11.x/critters/svg?seed=BoltEngineer&animation=true&radius=22&backgroundColor=e11d48",
+        "chatPath": "assets/avatars/bolt-chat.svg",
+        "bgHex": "#e11d48"
+      },
+      "profile": "bots/bolt/PROFILE.md",
+      "memory": "bots/bolt/MEMORY.md",
+      "groups": [
+        "team",
+        "dev-squad"
+      ],
+      "controls": {
+        "approvalPolicy": "autonomous-worktree-approve-push-or-prod",
+        "allowedSkills": [
+          "systematic-engineering",
+          "nextjs-react-expo-best-practices",
+          "code-to-cash",
+          "commit-to-content",
+          "cross-project-dispatch",
+          "group-room",
+          "handoff-to-pearl",
+          "drizzle-postgres-and-mcp-architecture",
+          "playwright-e2e-and-mobile-qa",
+          "analytics-and-event-instrumentation"
+        ],
+        "allowedConnectors": [
+          "github",
+          "linear",
+          "supabase:read"
+        ]
+      }
+    },
+    "pip": {
+      "id": "pip",
+      "name": "Pip",
+      "emoji": "🔵",
+      "title": "🔵 Pip (Errand Boy Bot)",
+      "role": "Ops, Launch Packager & Automation Runner",
+      "pipelineStage": "Packaging, Hygiene & Automation",
+      "threadId": "thread:mcp:7ef2710e-580a-4739-8cf9-0caef9590bf4:e0dcec3f-4f2a-4e57-95e8-80888452644b:3",
+      "link": "[🔵 Pip (Errand Boy Bot)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/thread:mcp:7ef2710e-580a-4739-8cf9-0caef9590bf4:e0dcec3f-4f2a-4e57-95e8-80888452644b:3)",
+      "modelSelection": {
+        "instanceId": "opencode",
+        "model": "opencode/muse-ember-1.1-free",
+        "options": {
+          "variant": "max"
+        }
+      },
+      "avatar": {
+        "pack": "dicebear/11.x/critters",
+        "seed": "OrcaCOO",
+        "localPath": "assets/avatars/pip.svg",
+        "url": "https://api.dicebear.com/11.x/critters/svg?seed=OrcaCOO&animation=true&radius=22&backgroundColor=0ea5e9",
+        "chatPath": "assets/avatars/pip-chat.svg",
+        "bgHex": "#0ea5e9"
+      },
+      "profile": "bots/pip/PROFILE.md",
+      "memory": "bots/pip/MEMORY.md",
+      "groups": [
+        "team",
+        "launch-squad",
+        "dev-squad"
+      ],
+      "controls": {
+        "approvalPolicy": "autonomous-local-chores-approve-destructive",
+        "allowedSkills": [
+          "launch-kit-ops",
+          "code-to-cash",
+          "commit-to-content",
+          "cross-project-dispatch",
+          "group-room",
+          "handoff-to-pearl",
+          "customer-support-and-changelogs",
+          "analytics-and-event-instrumentation"
+        ],
+        "allowedConnectors": [
+          "github:read",
+          "notion"
+        ]
+      }
+    },
+    "echo": {
+      "id": "echo",
+      "name": "Echo",
+      "emoji": "🔴",
+      "title": "🔴 Echo (Social Media Bot)",
+      "role": "Social Media Manager (Manual Strategy & Listening — Zero Automation)",
+      "pipelineStage": "Social Calendar, Timing & Post Feedback",
+      "threadId": "mcp:86f4b23d-7bd4-4dcf-acc9-04b2b8868781",
+      "link": "[🔴 Echo (Social Media Bot)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/mcp:86f4b23d-7bd4-4dcf-acc9-04b2b8868781)",
+      "modelSelection": {
+        "instanceId": "opencode",
+        "model": "opencode/muse-ember-1.1-free",
+        "options": {
+          "variant": "max"
+        }
+      },
+      "avatar": {
+        "pack": "dicebear/11.x/critters",
+        "seed": "EchoSocial",
+        "localPath": "assets/avatars/echo.svg",
+        "chatPath": "assets/avatars/echo-chat.svg",
+        "bgHex": "#ec4899",
+        "url": "https://api.dicebear.com/11.x/critters/svg?seed=EchoSocial&animation=true&radius=22&backgroundColor=ec4899"
+      },
+      "profile": "bots/echo/PROFILE.md",
+      "memory": "bots/echo/MEMORY.md",
+      "groups": [
+        "team",
+        "launch-squad",
+        "revenue-war-room"
+      ],
+      "controls": {
+        "approvalPolicy": "manual-only-zero-automation",
+        "allowedSkills": [
+          "social-media-playbook",
+          "social-listening-pulse",
+          "commit-to-content",
+          "group-room",
+          "handoff-to-pearl",
+          "viral-hooks-and-captions",
+          "content-repurposing-engine"
+        ],
+        "allowedConnectors": [
+          "web",
+          "notion:draft"
+        ]
+      }
+    },
+    "scoop": {
+      "id": "scoop",
+      "name": "Scoop",
+      "emoji": "🟢",
+      "title": "🟢 Scoop (Newspaper Boy Bot)",
+      "role": "Daily Field Newspaper Courier (8:00 PM Daily Edition)",
+      "pipelineStage": "Daily 8 PM Curated Mini-Articles",
+      "threadId": "mcp:bc362410-0b7a-4021-9e20-b1f76687fa23",
+      "link": "[🟢 Scoop (Newspaper Boy Bot)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/mcp:bc362410-0b7a-4021-9e20-b1f76687fa23)",
+      "modelSelection": {
+        "instanceId": "opencode",
+        "model": "opencode/muse-ember-1.1-free",
+        "options": {
+          "variant": "max"
+        }
+      },
+      "avatar": {
+        "pack": "dicebear/11.x/critters",
+        "seed": "ScoopNews",
+        "localPath": "assets/avatars/scoop.svg",
+        "chatPath": "assets/avatars/scoop-chat.svg",
+        "bgHex": "#06b6d4",
+        "url": "https://api.dicebear.com/11.x/critters/svg?seed=ScoopNews&animation=true&radius=22&backgroundColor=06b6d4"
+      },
+      "profile": "bots/scoop/PROFILE.md",
+      "memory": "bots/scoop/MEMORY.md",
+      "groups": [
+        "team",
+        "launch-squad"
+      ],
+      "controls": {
+        "approvalPolicy": "autonomous-daily-news-read-only",
+        "allowedSkills": [
+          "daily-field-newspaper",
+          "group-room",
+          "handoff-to-pearl",
+          "weekly-tech-radar-and-trends"
+        ],
+        "allowedConnectors": [
+          "web"
+        ]
+      }
+    }
+  }
+}
