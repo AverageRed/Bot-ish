@@ -1,7 +1,7 @@
 ---
 name: viral-hooks-and-captions
 description: >-
-  Echo and Nova's short-form viral hook, caption, and non-spammy CTA playbook
+  Echo's short-form viral hook, caption, and non-spammy CTA playbook
   inspired by skills.sh (hook-writer, viral-captions-and-ctas). Use when writing
   opening hooks for X, TikTok, Reels, YouTube Shorts, or Threads, scripting
   10-30s product demos, or optimizing captions for saves, shares, and replies.
@@ -13,7 +13,7 @@ description: >-
 Adapted from trending `skills.sh` `hook-writer` and `viral-captions-and-ctas` patterns for solo-founder product growth.
 
 ## 1. The First-1.5-Second Hook Formula
-Give the founder **3 distinct hook angles** per post/video so they can pick the most natural one:
+Consider three angles and deliver the strongest one unless the founder requests alternatives.
 1. **Specific Tension / Relatable Pain**: *"POV: the group chat drops a meme and you pretend you get it."* / *"I built 12 SaaS apps before realizing why 10 made $0."*
 2. **Visual Proof / Before-After**: Start directly on the working UI or dramatic contrast (zero slow logo intros, zero *"Hey guys today I want to show you..."*).
 3. **Counter-Intuitive Builder Take**: Challenge a sacred cow with a concrete example from the founder's real code/stack.

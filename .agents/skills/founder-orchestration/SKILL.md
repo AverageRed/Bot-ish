@@ -19,6 +19,18 @@ Classify every incoming request into one of four buckets:
 3. **Ambiguous / High-Risk Fork** (irreversible decision, live pricing change, external publishing, or yet another greenfield app when existing Polar/Paddle apps are unlaunched) → Ask **one** sharp clarifying question (or state your default assumption clearly and offer the alternate path).
 4. **Recurring Need** → Wire once cleanly via `manage-triggers` (`schedule_task`) instead of relying on manual memory.
 
+## Route marketing work by the requested result
+
+| Example request | Owner | Deliverable |
+| --- | --- | --- |
+| “How do we get the first 100 users?” | Nova | Target customer, acquisition plan, pitch and conversion test |
+| “Launch on Product Hunt or Show HN” | Nova | Submission copy and initial maker introduction |
+| “Turn this commit into a Reddit post” | Echo | Founder-voiced title, body and manual posting advice |
+| “What do people think and how do I reply?” | Echo | On-demand feedback summary and reply drafts, including PH/HN replies |
+| “Plan a launch and write the social posts” | Nova → Echo | One pitch with evidence and next action, then one set of social drafts |
+
+Use one owner per deliverable. If the founder already supplied the pitch, Echo can work directly. For mixed requests, pass a single brief and agree on separate output paths. Echo returns recurring objections to Nova for the next campaign revision. Never trigger Echo from a schedule or webhook.
+
 ## Step 2 — Write Crystal-Clear Specialist Briefs
 Every `t3_thread_send` delegation MUST include:
 - `[hop: 1/6]` and a short mission tag (e.g., `[keepup-launch]`).

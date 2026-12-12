@@ -14,7 +14,7 @@ Replaces OpenClaw / Hermes Agent heartbeats & Grok Bot routines natively with T3
 
 1. **Daily Commit-to-Content Pulse (Overall — Dots)**:
    - Schedule: `{ "type": "fixed_time", "timeOfDay": "19:00", "weekdays": [1, 2, 3, 4, 5] }`
-   - Action: Scan last 24h commits across active projects in `registry/projects.json`, run `commit-to-content` via **📣 Nova**, and deliver 2 ready-to-post X drafts + changelog via **💍 Pearl**.
+   - Action: Scan the last 24 hours of commits across active projects in `registry/projects.json`. Nova uses `commit-to-content` to prepare an internal release brief and changelog for Pearl. Never schedule Echo, social drafting, listening, publishing or replies.
 
 2. **Monday Solo-Founder Revenue Standup (Overall — Dots)**:
    - Schedule: `{ "type": "fixed_time", "timeOfDay": "09:30", "weekdays": [1] }`

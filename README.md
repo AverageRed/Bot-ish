@@ -125,14 +125,16 @@ These are the 11 bots in my setup. Borrow whichever ideas fit your workflow.
 | <img src="assets/avatars/pearl.svg" width="32" height="32" alt=""> **Pearl** | Show me the finished files and what I need to decide. | [`executive-briefing`](.agents/skills/executive-briefing/SKILL.md) |
 | <img src="assets/avatars/atlas.svg" width="32" height="32" alt=""> **Atlas** | Who is already solving this problem and what do they charge? | [`deep-competitive-intel`](.agents/skills/deep-competitive-intel/SKILL.md) |
 | <img src="assets/avatars/midas.svg" width="32" height="32" alt=""> **Midas** | Which feature makes sense to charge for first? | [`pricing-and-packaging`](.agents/skills/pricing-and-packaging/SKILL.md) |
-| <img src="assets/avatars/nova.svg" width="32" height="32" alt=""> **Nova** | Turn the last three commits into a launch post. | [`commit-to-content`](.agents/skills/commit-to-content/SKILL.md) |
-| <img src="assets/avatars/echo.svg" width="32" height="32" alt=""> **Echo** | Read these replies and draft responses for me to post manually. | [`social-listening-pulse`](.agents/skills/social-listening-pulse/SKILL.md) |
+| <img src="assets/avatars/nova.svg" width="32" height="32" alt=""> **Nova** | How do we get our first 100 users? Draft the pitch and signup page. | [`conversion-copywriting`](.agents/skills/conversion-copywriting/SKILL.md) |
+| <img src="assets/avatars/echo.svg" width="32" height="32" alt=""> **Echo** | Turn this demo into a Reddit post in my voice and suggest where to share it. | [`social-media-playbook`](.agents/skills/social-media-playbook/SKILL.md) |
 | <img src="assets/avatars/scoop.svg" width="32" height="32" alt=""> **Scoop** | Put together a short daily paper about my stack at 8 PM. | [`daily-field-newspaper`](.agents/skills/daily-field-newspaper/SKILL.md) |
 | <img src="assets/avatars/pixel.svg" width="32" height="32" alt=""> **Pixel** | Plan the first three screenshots for my app listing. | [`motion-and-demo-storyboards`](.agents/skills/motion-and-demo-storyboards/SKILL.md) |
 | <img src="assets/avatars/bolt.svg" width="32" height="32" alt=""> **Bolt** | Fix the broken links in a separate worktree and run tests. | [`systematic-engineering`](.agents/skills/systematic-engineering/SKILL.md) |
 | <img src="assets/avatars/pip.svg" width="32" height="32" alt=""> **Pip** | Gather the reports into a launch kit and check every link. | [`launch-kit-ops`](.agents/skills/launch-kit-ops/SKILL.md) |
 
 ## How a request moves through my team
+
+For a standalone social post, I go straight to **Echo**. For a product launch, **Nova** decides who the product is for, what to pitch and how to measure signups. Echo uses that pitch for the social drafts. I publish manually. When I ask Echo to review the replies, recurring questions go back to Nova to improve the pitch.
 
 1. **Orca picks the relevant bots.** It looks up their live thread IDs in [the roster](registry/bots.json) and sends them a task using `t3_thread_send`. Each handoff carries a hop counter. The instructions tell bots to stop forwarding at six hops.
 2. **The bots share notes and files.** A bot reads its profile, its memory, [your context](FOUNDER.md) and the relevant playbooks from [40 skills](.agents/skills/). The four [group rooms](groups/) are shared Markdown logs. Reports go under `outputs/YYYY-MM-DD/`.

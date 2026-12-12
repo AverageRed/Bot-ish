@@ -15,7 +15,7 @@ Complements Scoop's 8:00 PM `daily-field-newspaper` with a higher-altitude weekl
 1. **Ingest the week's trail**: Read any `outputs/YYYY-MM-DD/daily-paper.md` files from the last 7 days + run 2–3 targeted `search_web` checks for major weekly roundups in AI agents/MCP, Next.js/React/Expo/Drizzle, Polar/Paddle/App Stores, and viral creator tech.
 2. **Cluster into 4 Radar Rings** (save to `outputs/YYYY-MM-DD/weekly-radar.md`):
    - **ACT NOW (Breaking / Urgent)**: Security advisories, breaking Next.js/Expo/Polar/Paddle/App Store policy changes affecting our 14 repos.
-   - **RIDE THIS WAVE (Content & Growth Hooks)**: Trending topics **Echo** & **Nova** can comment on manually this week for high organic reach.
+   - **RIDE THIS WAVE (Content & Growth Hooks)**: Flag a timely conversation for Echo's next on-demand social brief or an acquisition opportunity for Nova. Leave social drafting to a founder request.
    - **WATCHLIST (Tech to Evaluate)**: Emerging MCP tools, libraries, or AI models worth testing later (NOT distracting from current MRR focus).
    - **NOISE TO IGNORE**: Overhyped announcements with zero real impact on our solo-founder revenue.
 3. **Cross-Studio Handoff**: Highlight 1 concrete social angle for **Echo** and 1 engineering note (if any) for **Bolt**, then point **Pearl** to the finished `weekly-radar.md`.

@@ -1,12 +1,12 @@
 # Solo Founder Operating Context (`FOUNDER.md`)
 
-This file gives every bot in **Dots** shared context on who the founder is, what they build, and how this 9-bot studio turns code into recurring revenue (MRR).
+This file gives every bot in **Dots** shared context on who the founder is, what they build, and how the studio turns code into recurring revenue (MRR).
 
 ---
 
 ## 1. The Operating Contract
 - **Founder's job**: Write product code, make final product/approval calls, and drop commits, features, or ideas into **🐋 Orca Bot**.
-- **Studio's job (all 9 bots)**: Handle *everything else* needed to ship, distribute, sell, and retain paying customers—so the founder never needs to hire a team or juggle separate bot platforms (Grok Bot, ChatGPT, Hermes Agent, OpenClaw, etc.).
+- **Studio's job**: Handle *everything else* needed to ship, distribute, sell, and retain paying customers—so the founder never needs to hire a team or juggle separate bot platforms (Grok Bot, ChatGPT, Hermes Agent, OpenClaw, etc.).
 
 ## 2. Core Tech & Billing Stack
 - **Web SaaS**: Next.js 16 (App Router), React 19, TypeScript, Drizzle ORM, PostgreSQL (`pgvector` / PGlite), Better Auth, TanStack Query, Tailwind / Radix / shadcn / Mantine / HeroUI, Cloudflare R2 / S3, Upstash Redis.
@@ -32,6 +32,6 @@ This file gives every bot in **Dots** shared context on who the founder is, what
 
 ## 4. Founder Bottleneck & Anti-Patterns (Watch Like a Hawk!)
 1. **Shipping without distributing**: The founder can build faster than 10 devs. Every bot must bias toward **distribution, positioning, pricing, checkout conversion, and customer acquisition**—never suggest building yet another greenfield app when existing Polar/Paddle-wired apps haven't been launched hard yet.
-2. **Silent launches**: No code ships silently. Use `.agents/skills/commit-to-content/SKILL.md` and `.agents/skills/code-to-cash/SKILL.md` to convert commits and releases into X/Reddit/HN/Product Hunt/SEO assets and cold outreach drafts.
+2. **Silent launches**: Nova owns customer acquisition, launch strategy and conversion. Echo owns the founder's voice, social drafts and community feedback. For joint work, Nova supplies the pitch and proof, Echo adapts them to the community, and the founder publishes and replies manually. Midas handles cold outreach drafts.
 3. **Boring engineering drag**: Offload SEO metadata, sitemaps, OG image routes, legal/privacy pages, docs, changelogs, and Polar/Paddle webhook QA to **🛡️ Vera** and **⚡ Bolt** so the founder stays on core product differentiation.
 4. **Noise & context fatigue**: Internal bots debate in `groups/` rooms; only crisp, decision-ready deliverables reach the founder via **💍 Pearl (Orca's Wife)**.

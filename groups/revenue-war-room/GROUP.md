@@ -14,5 +14,6 @@ Dedicated war room to turn the founder's portfolio (`FOUNDER.md`) into predictab
 ## Typical Pipeline
 1. **🔍 Atlas** brings competitor pricing, buyer complaints, and exact ICP channels.
 2. **💰 Midas** designs the offer, Polar/Paddle tier structure, paywall triggers, and cold outbound scripts.
-3. **📣 Nova** aligns hero copy, hooks, and channel distribution with Midas's offer.
-4. **🐋 Orca** approves priority and **💍 Pearl** delivers the Revenue Action Plan to the founder.
+3. **🟠 Nova** aligns the acquisition plan, pitch and conversion test with Midas's offer.
+4. On request, **🔴 Echo** reviews community reactions and drafts manual replies. Send recurring messaging objections to Nova for the next test and pricing concerns to Midas.
+5. **🔘 Orca** approves priority and **⚪ Pearl** delivers the Revenue Action Plan to the founder.

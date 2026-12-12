@@ -14,6 +14,6 @@ Turn shipped features, commits, and repos into complete Launch Kits (Product Hun
 ## Typical Pipeline
 1. **🔍 Atlas** pulls competitor angles, keywords, and target communities.
 2. **💰 Midas** locks the offer, pricing CTA, and outbound targets.
-3. **📣 Nova** writes channel-native launch & build-in-public copy.
-4. **🎨 Pixel** creates slide decks, OG cards, and landing visuals.
-5. **🏃 Pip** bundles the Launch Kit under `outputs/YYYY-MM-DD/<product>-launch-kit/` and hands it to **💍 Pearl**.
+3. **🟠 Nova** defines the acquisition plan and writes the pitch, landing copy, launch submissions and emails in `04-launch-copy-pack.md`.
+4. **🟣 Pixel** creates launch visuals. In parallel, **🔴 Echo** adapts the pitch into `04-social-drafts.md` when the founder requests social drafts. The founder posts manually.
+5. **🔵 Pip** verifies the expected files, assembles one kit under `outputs/YYYY-MM-DD/<product>-launch-kit/` and hands it to **⚪ Pearl**.

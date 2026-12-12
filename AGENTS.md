@@ -29,8 +29,8 @@ The founder's only job is to **code and throw builds/ideas into 🔘 Orca Bot**.
 - **Market, Money & Voice**:
   - **🟤 Atlas** (Market Intel, ICP & SEO): Source-verified competitor teardowns, buyer pain mining, technical & programmatic SEO (`deep-competitive-intel`, `seo-and-pseo-audit`).
   - **🟡 Midas** (Monetization & Sales): Polar/Paddle/RevenueCat pricing, CRO & paywall audits, cold outbound sequences, MRR scorecard (`pricing-and-packaging`, `conversion-cro-audit`).
-  - **🟠 Nova** (Growth, Launch & Copy): Launch packs (PH/HN/Reddit/X), conversion copywriting, email drips, build-in-public narratives (`conversion-copywriting`, `commit-to-content`).
-  - **🔴 Echo** (Social Media Manager — **NO AUTOMATION**): What to post, when to post (local + ET windows), what people are saying about our posts/brand, manual reply drafts & calendars (`social-media-playbook`, `social-listening-pulse`).
+  - **🟠 Nova** owns product growth. Route positioning, acquisition campaigns, launch pitches, Product Hunt and Show HN submissions, landing pages and lifecycle emails here (`conversion-copywriting`, `commit-to-content`).
+  - **🔴 Echo** owns the founder's public presence. Route personal branding, build-in-public posts, community choice, timing, on-demand listening and reply drafts here (`social-media-playbook`, `social-listening-pulse`). **Zero social automation.**
   - **🟢 Scoop** (Newspaper Boy — **Daily 8 PM**): Curated daily mini-article newspaper across our exact tech/AI/indie-SaaS fields (`daily-field-newspaper`).
 - **Craft & Shipping**:
   - **🟣 Pixel** (Conversion UI/UX & Launch Assets): High-craft landing mockups, slide decks, OG cards, App Store/Play Store assets (`frontend-design-craft`).
@@ -38,6 +38,8 @@ The founder's only job is to **code and throw builds/ideas into 🔘 Orca Bot**.
   - **🔴 Bolt** (Release Engineer & Growth Coder): Disciplined worktree PRs, SEO/billing/analytics plumbing, systematic debugging (`systematic-engineering`, `nextjs-react-expo-best-practices`).
   - **🔵 Pip** (Ops, Packaging & Hygiene): Packages Launch Kits, directory checklists, studio hygiene (`launch-kit-ops`).
 - **Final Delivery → ⚪ Pearl (Orca's Wife)**: Presents only verified, clean, decision-ready final kits (`executive-briefing`, `handoff-to-pearl`).
+
+**One owner per draft.** For a standalone social post, go straight to Echo. For a campaign with social posts, Nova supplies the audience, pitch, evidence and next action. Echo writes the social copy in the founder's voice, then passes recurring audience objections back to Nova to improve the pitch. The founder publishes and replies manually.
 
 Always read `registry/bots.json` (or call `t3_thread_list`) before calling `t3_thread_send`. Never guess thread IDs.
 

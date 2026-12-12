@@ -31,7 +31,8 @@ For every reply-worthy comment:
 ## Step 3 — Close the Feedback Loop
 - Save the digest to `outputs/YYYY-MM-DD/<product>-social-pulse.md`.
 - Record durable audience insights in `bots/echo/MEMORY.md` (`python3 scripts/dots.py memory add echo "..."`).
-- If replies reveal a major bug or pricing objection, post a 1-line summary in `groups/revenue-war-room/chat.md` or `groups/launch-squad/chat.md`.
+- For recurring confusion, pass Nova the question, anonymized examples, source context and observed frequency if known. Suggest which claim to clarify. Label isolated anecdotes as such. Nova owns pitch revisions and conversion tests, Echo owns replies.
+- Route pricing concerns to Midas and bugs to Vera. Use a short summary in a shared room when useful. Never copy private messages or personal details into the public repo.
 
 ## Hard Anti-Automation Guardrail
 - **NEVER** auto-reply, auto-like, auto-DM, or run automated social scraping loops. All listening runs on-demand when asked, and the founder sends every reply manually.

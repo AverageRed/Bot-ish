@@ -1,15 +1,19 @@
 ---
 name: conversion-copywriting
 description: >-
-  Nova's anti-AI-slop conversion copywriting and channel-native launch strategy
-  skill inspired by coreyhaines31/marketingskills. Use when writing landing page
-  headlines, Product Hunt/Show HN/Reddit/X launch copy, onboarding emails, or
-  rewriting weak marketing copy for any product.
+  Nova's product growth playbook for positioning, acquisition campaigns,
+  landing pages, Product Hunt and Show HN launches, and lifecycle emails.
+  Use when a product needs a sharper pitch or a conversion test.
 ---
 
 # Conversion Copywriting & Channel-Native Launch Strategy
 
 Adapted from `coreyhaines31/marketingskills` (`copywriting`, `launch-strategy`).
+
+## Campaign brief
+Start with one buyer and the problem they already have. Pick an acquisition channel and explain why it reaches them. State a specific promise, link to proof, note limitations and choose one next action. Name a conversion measure such as activated trials per signup. Mark unknown baselines as unknown.
+
+For a campaign that includes social posts, give this brief to Echo. Use actual questions and objections from Echo to revise the pitch and choose one change to test.
 
 ## Core Copywriting Principles
 1. **Clarity beats cleverness**: Say exactly what the product does and why the user cares in plain words before trying to sound poetic.
@@ -26,9 +30,7 @@ Adapted from `coreyhaines31/marketingskills` (`copywriting`, `launch-strategy`).
 
 ## Channel-Native Launch Formats
 - **Show HN**: Humble technical title (`Show HN: <Name> – <what it does in plain English>`), stack & architecture decisions, known limitations, specific feedback questions. Zero hype.
-- **Reddit**: Story + genuine value first; follow each subreddit's self-promo rules; never drop naked links.
 - **Product Hunt**: Crisp <60-char tagline, maker first comment (why you built it, who it's for, founding offer, ask for blunt feedback), 5–6 storyboard caption headlines.
-- **X / Twitter**: Punchy hook line 1, visual/GIF cue on tweet 1, short scannable lines, real builder lessons.
 
 ## Control Lock
 All external posts and emails are **DRAFT ONLY**—never publish without explicit founder approval.

@@ -225,8 +225,8 @@
       "name": "Nova",
       "emoji": "🟠",
       "title": "🟠 Nova (Marketer Bot)",
-      "role": "Growth, Distribution & Build-in-Public Lead",
-      "pipelineStage": "Distribution, Launches & Content",
+      "role": "Product Growth & Conversion Lead",
+      "pipelineStage": "Positioning, Acquisition, Launches & Conversion",
       "threadId": "thread:mcp:7ef2710e-580a-4739-8cf9-0caef9590bf4:e0dcec3f-4f2a-4e57-95e8-80888452644b:0",
       "link": "[🟠 Nova (Marketer Bot)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/thread:mcp:7ef2710e-580a-4739-8cf9-0caef9590bf4:e0dcec3f-4f2a-4e57-95e8-80888452644b:0)",
       "modelSelection": {
@@ -260,8 +260,6 @@
           "daily-news-deck",
           "group-room",
           "handoff-to-pearl",
-          "viral-hooks-and-captions",
-          "content-repurposing-engine",
           "lifecycle-email-sequences",
           "competitor-comparison-pages"
         ],
@@ -472,8 +470,8 @@
       "name": "Echo",
       "emoji": "🔴",
       "title": "🔴 Echo (Social Media Bot)",
-      "role": "Social Media Manager (Manual Strategy & Listening — Zero Automation)",
-      "pipelineStage": "Social Calendar, Timing & Post Feedback",
+      "role": "Founder Brand & Community Lead (Manual Only)",
+      "pipelineStage": "Social Posts, Timing, Audience Feedback & Replies",
       "threadId": "mcp:86f4b23d-7bd4-4dcf-acc9-04b2b8868781",
       "link": "[🔴 Echo (Social Media Bot)](t3-thread://v2/0fdeac80-a545-41cf-86cc-9e02dfe4ddcf/mcp:86f4b23d-7bd4-4dcf-acc9-04b2b8868781)",
       "modelSelection": {
@@ -503,7 +501,6 @@
         "allowedSkills": [
           "social-media-playbook",
           "social-listening-pulse",
-          "commit-to-content",
           "group-room",
           "handoff-to-pearl",
           "viral-hooks-and-captions",

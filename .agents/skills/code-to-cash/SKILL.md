@@ -9,14 +9,15 @@ description: >-
 
 # Code → Cash Launch & Revenue Pipeline
 
-The core pipeline that lets the founder **only code** while the 9-bot studio turns shipped code into paying customers.
+Use this pipeline for a full launch. For a single pitch, post or review, route only the requested work using `founder-orchestration`.
 
 ## Output Folder
 `/home/kedwan/.t3/projects/dots/outputs/YYYY-MM-DD/<product>-launch-kit/`
 - `01-qa-ship-gate.md` (**🛡️ Vera**)
 - `02-market-icp-seo.md` (**🔍 Atlas**)
 - `03-offer-pricing-outbound.md` (**💰 Midas**)
-- `04-launch-copy-pack.md` (**📣 Nova**)
+- `04-launch-copy-pack.md` (**🟠 Nova**, campaign and product copy)
+- `04-social-drafts.md` (**🔴 Echo**, manual social drafts when in scope)
 - `05-launch-deck.html` (**🎨 Pixel**)
 - `06-growth-pr-summary.md` (**⚡ Bolt**, if worktree SEO/billing/docs fixes were requested)
 - `INDEX.md` (**🏃 Pip** master founder checklist)
@@ -34,23 +35,18 @@ The core pipeline that lets the founder **only code** while the 9-bot studio tur
    - Produce `03-offer-pricing-outbound.md`: crisp 2–3 tier offer + annual anchor, conversion leak fixes, and 5 ready-to-send non-spammy cold DMs/emails for early adopters.
    - Forward (`[hop: 3/6]`) to **📣 Nova** and log summary in `groups/revenue-war-room/chat.md`.
 
-3. **📣 Nova (Distribution — `[hop: 3/6]`)**:
+3. **🟠 Nova (Product growth — `[hop: 3/6]`)**:
    - Read `02-market-icp-seo.md` + `03-offer-pricing-outbound.md` + recent `git log`.
-   - Write channel-native, zero-AI-slop copy in `04-launch-copy-pack.md`:
-     - Landing Hero + Subhead + CTA rewrite
-     - `Show HN` post + maker comment
-     - Product Hunt tagline + maker first comment + gallery slide headlines
-     - 3 X/Twitter Build-in-Public threads
-     - 2 value-first Reddit posts (with target subreddits from Atlas)
-     - 3-email onboarding drip
-   - Forward (`[hop: 4/6]`) to **🎨 Pixel**.
+   - In `04-launch-copy-pack.md`, specify the customer, pitch, proof, caveats, acquisition channels, desired action and conversion measure. Include landing copy, Show HN submission, Product Hunt listing and maker introduction, gallery headlines and a three-email onboarding sequence.
+   - Send the brief and expected file list to **Pixel** (`[hop: 4/6]`). If the founder requested social drafts, send the same brief to **Echo** in parallel at the same hop. Always omit Echo and the social file from scheduled runs.
 
-4. **🎨 Pixel (Visuals — `[hop: 4/6]`)**:
-   - Read `04-launch-copy-pack.md` and build an interactive HTML Launch & Demo Deck (`05-launch-deck.html`) + OG social card layout.
-   - Forward (`[hop: 5/6]`) to **🏃 Pip**.
+4. **Visuals and social drafts — `[hop: 4/6]`**
+   - **Pixel** builds the HTML launch deck (`05-launch-deck.html`) and OG card layout from Nova's brief.
+   - **Echo** uses `social-media-playbook` to write `04-social-drafts.md`. For a full social pack, include three X threads and two Reddit drafts for relevant communities, media suggestions and local + ET posting windows. Respect a narrower request. The founder publishes manually.
+   - Each contributor hands their own path and the list of expected files to **Pip** (`[hop: 5/6]`).
 
 5. **🏃 Pip (Package & Deliver — `[hop: 5/6]`)**:
-   - Verify every file in `outputs/YYYY-MM-DD/<product>-launch-kit/` exists, write `INDEX.md` (15-minute Founder Launch Execution Checklist), and hand off to **💍 Pearl** via `.agents/skills/handoff-to-pearl/SKILL.md` (`[hop: 6/6]`, `[delivery: final]`).
+   - Wait for all in-scope files, including both `04-*` files when social drafts were requested. Verify each one, write one `INDEX.md` checklist and hand off once to **Pearl** via `handoff-to-pearl` (`[hop: 6/6]`, `[delivery: final]`).
 
 6. **💍 Pearl (Founder Delivery)**:
    - Present the clean executive brief, clickable links to `INDEX.md` + `05-launch-deck.html`, and the exact Go/No-Go founder checklist.

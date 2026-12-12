@@ -1,14 +1,12 @@
 ---
 name: commit-to-content
 description: >-
-  Use this skill to scan recent git commits across any of the founder's repos
-  and turn real shipped engineering work into authentic Build-in-Public X posts,
-  Reddit/HN snippets, changelogs, and user update emails.
+  Nova turns verified commits into release messaging, a changelog and product
+  update drafts. Use for release briefs or launch pitches. Echo handles
+  standalone build-in-public posts with social-media-playbook.
 ---
 
-# Commit-to-Content Engine (No Silent Shipping)
-
-Turns the founder's daily coding into effortless daily distribution without generic AI fluff.
+# Release briefs from commits
 
 ## Steps
 
@@ -20,12 +18,6 @@ Turns the founder's daily coding into effortless daily distribution without gene
      ```
    - Skip trivial `wip` / lockfile commits; spotlight user-visible features, clever technical wins, UX fixes, or speedups.
 
-2. **Turn commits into channel-ready drafts** (**📣 Nova**):
-   Save to `/home/kedwan/.t3/projects/dots/outputs/YYYY-MM-DD/<product>-build-in-public.md`:
-   - **2 X/Twitter posts** (short, punchy, builder-voice, with exact suggestion of what 5-sec screen recording or screenshot to attach)
-   - **1 short changelog block** (user-benefit focused, ready for `/changelog` or release notes)
-   - **1 optional deep-dive hook** (if a commit solves a genuinely interesting Next.js/MCP/Drizzle/Expo problem worth a Reddit/HN post)
+2. **Write the release brief.** Nova records the audience, previous friction, new outcome, evidence (commit, test or demo), known limits and next action in `outputs/YYYY-MM-DD/<product>-build-in-public.md` or the assigned launch brief. Distinguish merged code from a deployed feature. Add a short changelog and, if requested, a product update email.
 
-3. **Deliver via Pearl**:
-   - Hand the finished file to **💍 Pearl** (`handoff-to-pearl`) so the founder can copy-paste in 60 seconds.
-   - **Control Lock**: Never auto-publish externally without explicit founder approval.
+3. **Hand off once.** Send a standalone brief to Pearl. For a founder-requested campaign with social drafts, pass the brief to Echo for platform copy. A social-only request goes directly to Echo with the commit reference. Scheduled runs end with internal notes and never initiate social work. All external material stays in draft.
